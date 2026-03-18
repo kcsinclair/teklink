@@ -1,0 +1,10 @@
+{
+    "default_redirect": "https://default.domain",
+    "links": {
+        "test": {
+            "url": "https://example.com",
+            "created": "2026-02-12T00:58:54+00:00",
+            "updated": "2026-02-12T00:58:54+00:00"
+        }
+    }
+}

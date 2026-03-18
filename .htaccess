@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Rewrite /link/<code> to link.php?code=<code>
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^link/([a-zA-Z0-9_-]+)$ link.php?code=$1 [L,QSA]
+
+# Block direct access to sensitive files
+<FilesMatch "\.(json|log)$">
+    Require all denied
+</FilesMatch>
