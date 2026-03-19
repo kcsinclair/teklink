@@ -44,11 +44,14 @@ Apache rewrites this to `link.php`, which looks up `meeting-with-keith` in `link
    chmod 664 links.json
    touch link.log && chmod 664 link.log
    ```
-4. Add your first link:
+4. Set the default domain:
+   ```php link-cli.php default_redirect https://yourdomain.com
+   ```
+5. Add your first link:
    ```bash
    php link-cli.php add google https://google.com
    ```
-5. Visit `https://yourdefault.domain/link/google` to test.
+6. Visit `https://yourdefault.domain/link/google` to test.
 
 ## CLI Usage
 
